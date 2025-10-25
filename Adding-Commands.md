@@ -1,4 +1,4 @@
-Learn how to add new commands to Pip bot.
+Learn how to add new commands to the PITP bot.
 
 ## Quick Start: Simple Command
 
