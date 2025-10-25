@@ -3,7 +3,7 @@
 ```
 pitp-bot/
 ├── src/
-│   ├── main.rs              # Entry point, bot initialization
+│   ├── main.rs              # Entry point, bot initialisation
 │   ├── types.rs             # Shared type definitions
 │   ├── config.rs            # Configuration constants
 │   ├── logging.rs           # Logging utilities
@@ -28,7 +28,7 @@ pitp-bot/
 ### Core Files
 
 #### `src/main.rs`
-**Purpose**: Bot entry point and initialization
+**Purpose**: Bot entry point and initialisation
 
 **Responsibilities**:
 - Load environment variables
@@ -56,7 +56,7 @@ pub type Context<'a> = poise::Context<'a, Data, Error>;
 - Other configuration values
 
 #### `src/logging.rs`
-**Purpose**: Centralized logging functions
+**Purpose**: Centralised logging functions
 
 **Functions**:
 - `log_action()` - Log bot actions
@@ -107,7 +107,7 @@ pub fn get_commands() -> Vec<poise::Command<Data, Error>> {
 
 **Pattern**: User-facing helper commands
 
-## Command Organization Guidelines
+## Command Organisation Guidelines
 
 ### When to Create a New File
 
